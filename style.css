@@ -1,0 +1,18 @@
+body{
+    background-image:url("web.jpeg");
+    align-items: center;
+}
+input{
+    margin-top: 5%;
+    margin-bottom: 5%;
+    padding-bottom: -2%;
+    padding-top: -2%;
+    border-radius: 20px;
+}
+.pic{
+    width:10px;
+    position:absolute;
+    top: 5px;
+    right:5px;
+    margin-left: 50%;
+}
